@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SHUBHAM AI</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stars"></div>
+
+  <!-- SPLASH -->
+  <section id="screen-splash" class="screen">
+    <div class="splash-inner">
+      <div class="orb-big">
+        <span class="star-core">★</span>
+        <span class="star-mini star-mini-1">★</span>
+        <span class="star-mini star-mini-2">★</span>
+      </div>
+      <h1 id="splash-title" class="glow-title splash-title"></h1>
+      <div class="gold-line"></div>
+      <div class="tag">★ Private AI Access ★</div>
+    </div>
+  </section>
+
+  <!-- LOGIN -->
+  <section id="screen-login" class="screen hidden">
+    <div class="card fade-up" id="login-card">
+      <div class="brand-row">
+        <div class="orb-small" id="orb-login"></div>
+        <span class="glow-title" style="font-size:1.5rem;">SHUBHAM AI</span>
+      </div>
+      <p class="subtle">PRIVATE ACCESS ONLY</p>
+
+      <label class="field-label">Name</label>
+      <input id="login-name" class="field" type="text" placeholder="Enter your name" autofocus />
+
+      <label class="field-label">Password</label>
+      <input id="login-pass" class="field" type="password" placeholder="Enter password" />
+
+      <div id="login-error" class="error hidden">Name or password is incorrect.</div>
+
+      <button id="login-btn" class="btn-gold">🔒 Continue</button>
+    </div>
+  </section>
+
+  <!-- COUNTRY -->
+  <section id="screen-country" class="screen hidden">
+    <div class="card fade-up" style="max-width:380px;">
+      <div class="brand-row">
+        <span class="glow-title" style="font-size:1.3rem;">Choose your country</span>
+      </div>
+      <p class="subtle">SHUBHAM AI will reply to you in your local language.</p>
+
+      <input id="country-search" class="field" type="text" placeholder="Search country or language…" />
+
+      <div id="country-list" class="country-list"></div>
+    </div>
+  </section>
+
+  <!-- CHAT -->
+  <section id="screen-chat" class="screen hidden chat-screen">
+    <header class="chat-header">
+      <div class="brand-row">
+        <div class="orb-small" id="orb-chat"></div>
+        <div>
+          <div class="glow-title" style="font-size:1.1rem;">SHUBHAM AI</div>
+          <div id="chat-status" class="chat-status">Online</div>
+        </div>
+      </div>
+      <button id="lock-btn" class="btn-outline">↺ Lock</button>
+    </header>
+
+    <div id="chat-messages" class="chat-messages"></div>
+
+    <div class="chat-input-row">
+      <textarea id="chat-input" rows="1" placeholder="Message SHUBHAM AI…"></textarea>
+      <button id="chat-send" class="btn-gold btn-send">➤</button>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
